@@ -1,0 +1,92 @@
+/*
+ * Arquivo: styles.css
+ * Descrição: Estilos para a página da dupla Maiara & Maraisa
+ */
+
+/* Estilos globais para o corpo da página */
+body {
+    /* Define a fonte padrão para o texto */
+    font-family: 'Arial', sans-serif;
+    /* Cor de fundo cinza claro */
+    background-color: #f0f0f0;
+    /* Cor do texto principal */
+    color: #333;
+    /* Alinha todo o conteúdo ao centro */
+    text-align: center;
+    /* Remove a margem padrão do navegador */
+    margin: 0;
+    /* Adiciona um preenchimento na parte superior e inferior */
+    padding: 20px;
+}
+
+/* Estilos para o contêiner principal da página */
+.container {
+    /* Largura máxima do contêiner */
+    max-width: 800px;
+    /* Centraliza o contêiner na página */
+    margin: auto;
+    /* Cor de fundo branca para o contêiner */
+    background-color: #fff;
+    /* Adiciona preenchimento interno */
+    padding: 20px;
+    /* Arredonda as bordas do contêiner */
+    border-radius: 10px;
+    /* Adiciona uma sombra suave para dar profundidade */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para o título principal (H1) */
+h1 {
+    /* Cor vermelha vibrante para o título */
+    color: #d82b2b;
+}
+
+/* Estilos para o contêiner da imagem */
+.image-container img {
+    /* Garante que a imagem se ajuste à largura do contêiner */
+    max-width: 100%;
+    /* Mantém a proporção da imagem */
+    height: auto;
+    /* Arredonda as bordas da imagem */
+    border-radius: 10px;
+    /* Adiciona um espaço abaixo da imagem */
+    margin-bottom: 20px;
+}
+
+/* Estilos para o contêiner do vídeo */
+.video-container {
+    /* Adiciona um espaço na parte superior do contêiner */
+    margin-top: 20px;
+}
+
+/* Estilos para o iframe do YouTube */
+iframe {
+    /* Garante que o iframe ocupe 100% da largura do contêiner */
+    width: 100%;
+    /* Altura fixa para o vídeo */
+    height: 450px;
+    /* Arredonda as bordas do iframe */
+    border-radius: 10px;
+    /* Remove a borda padrão do iframe */
+    border: none;
+}
+
+/* * Estilos responsivos (media queries)
+ * Ajustam a página para diferentes tamanhos de tela.
+ */
+
+/* Para telas com largura máxima de 768px (como tablets) */
+@media (max-width: 768px) {
+    iframe {
+        /* Reduz a altura do vídeo para se adequar a telas menores */
+        height: 300px;
+    }
+}
+
+/* Para telas com largura máxima de 480px (como celulares) */
+@media (max-width: 480px) {
+    iframe {
+        /* Reduz ainda mais a altura do vídeo para se adequar a telas de celular */
+        height: 200px;
+    }
+}
